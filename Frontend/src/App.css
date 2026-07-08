@@ -1,0 +1,127 @@
+:root { color-scheme: light; }
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f4f5f7;
+  color: #1a1a2e;
+}
+
+.page { padding: 24px 32px; max-width: 1400px; margin: 0 auto; }
+
+h1 { font-size: 22px; margin-bottom: 20px; color: #1a1a2e; }
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid #e3e5ea;
+  border-radius: 10px;
+}
+
+.toolbar select {
+  padding: 6px 10px;
+  border: 1px solid #ccd0d8;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.toolbar label { font-size: 13px; color: #333; }
+.llm-toggle { display: flex; align-items: center; }
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.3fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.column h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #5b5fc7;
+  margin: 0 0 12px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e3e5ea;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.card-title { font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+
+.panel-content {
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+  color: #444;
+}
+
+.action-desc { font-size: 12px; color: #777; margin-bottom: 10px; }
+
+.field { margin-bottom: 10px; }
+.field label { display: block; font-size: 12px; margin-bottom: 4px; color: #555; }
+.req { color: #e23; }
+
+.field input {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #ccd0d8;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a2e;
+}
+
+.btn-row { display: flex; gap: 8px; margin-top: 10px; }
+
+button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.approve { background: #e7f6ec; color: #1a7f43; }
+.reject  { background: #fdeaea; color: #c0392b; }
+.approve:hover { background: #d4efdd; }
+.reject:hover  { background: #f9d6d6; }
+
+.action.approved { border-color: #1a7f43; }
+.action.rejected { border-color: #c0392b; opacity: 0.7; }
+
+.status-tag {
+  margin-top: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: right;
+  color: #555;
+}
+
+.reply-box {
+  width: 100%;
+  min-height: 320px;
+  border: none;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  outline: none;
+  background: #fff;
+  color: #1a1a2e;
+}

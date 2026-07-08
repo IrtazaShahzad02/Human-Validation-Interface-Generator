@@ -1,0 +1,24 @@
+{
+  "agent_name": "Restaurant Booking Agent",
+  "system_prompt": "You are a reservations agent for a restaurant. Your tasks: read incoming reservation requests, check availability against the booking system, and either create or cancel a booking using the available tools. Always confirm the details back to the guest in a short, polite reply.",
+  "user_prompt_template": "Restaurant policy:\n{{restaurant_policy}}\n\nGuest request:\n{{guest_request}}\n\nCurrent availability:\n{{availability_data}}\n\nReply:",
+  "tools": [
+    {
+      "name": "create_table_booking",
+      "description": "Creates a new table reservation for the given date, time, and number of guests.",
+      "parameters": [
+        { "name": "booking_date", "type": "string", "required": true },
+        { "name": "booking_time", "type": "string", "required": true },
+        { "name": "party_size", "type": "int", "required": true },
+        { "name": "special_requests", "type": "string", "required": false }
+      ]
+    },
+    {
+      "name": "cancel_table_booking",
+      "description": "Cancels an existing reservation identified by its booking reference.",
+      "parameters": [
+        { "name": "booking_reference", "type": "string", "required": true }
+      ]
+    }
+  ]
+}

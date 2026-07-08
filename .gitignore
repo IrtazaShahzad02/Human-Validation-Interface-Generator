@@ -1,0 +1,16 @@
+# Secrets
+.env
+**/.env
+
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+
+# Node / React
+**/node_modules/
+**/dist/
+
+# OS junk
+.DS_Store
+Thumbs.db
